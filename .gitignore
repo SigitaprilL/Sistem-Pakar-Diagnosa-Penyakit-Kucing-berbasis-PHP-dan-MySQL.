@@ -1,0 +1,16 @@
+# System
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+
+# Environment / configuration
+.env
+
+# XAMPP
+xampp/
